@@ -31,7 +31,8 @@ A modern, AI-powered barcode and QR code reader application built with **Next.js
 - **Export**: Download scan history as JSON/CSV
 
 ## 🚀 Live Demo
-<img width="1708" height="880" alt="image" src="https://github.com/user-attachments/assets/035f8a57-e258-4035-9c4b-5ee29ca87096" />
+<img width="1710" height="913" alt="image" src="https://github.com/user-attachments/assets/77e72b32-7edf-4a18-b99f-16bbaf1b49fa" />
+
 
 🌐 **[View Live Application](https://your-app-name.vercel.app)**
 
